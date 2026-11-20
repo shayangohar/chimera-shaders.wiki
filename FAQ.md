@@ -18,7 +18,7 @@ Not yet. If you'd like one for newer versions of Minecraft on Mojang's official 
 
 ### Is it faster than Iris?
 
-On NVIDIA cards, yes. I generally see a 20-25% FPS uplift. On AMD (from my very limited testing from friends with AMD cards) it appears to do nothing FPS-wise, but that could also be explained by older RDNA 2 or just a system bottleneck. In heavy modpacks, like [ATM10](https://www.curseforge.com/minecraft/modpacks/all-the-mods-10), FPS might even be lower than Iris due to a myriad of reasons. Future updates will aim to boost performance even more.
+On NVIDIA cards, yes. On my machine I see around a 10-15% FPS uplift in my testing scene, sometimes up to 20% (setup in the [README](https://github.com/shayangohar/chimera-shaders#status)). On AMD (from my very limited testing from friends with AMD cards) it appears to do nothing FPS-wise, but that could also be explained by older RDNA 2 or just a system bottleneck. In heavy modpacks, like [ATM10](https://www.curseforge.com/minecraft/modpacks/all-the-mods-10), FPS might even be lower than Iris due to a myriad of reasons. Future updates will aim to boost performance even more.
 
 ### How does Chimera work?
 
