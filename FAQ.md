@@ -56,6 +56,6 @@ Yes, but no [Flywheel](https://github.com/Engine-Room/Flywheel) support at the m
 > 2. An illusion or fabrication of the mind; especially: an unrealizable dream
 > 3. an individual, organ, or part consisting of tissues of diverse genetic constitution
 
-Chimera was built from parts that aren't made for each other. The shader packs it runs were written in the OptiFine format and for OpenGL. Chimera stitches the two together.
+Chimera was built from parts that aren't made for each other. The shader packs it runs were written in the OptiFine format and for OpenGL. Chimera stitches the two together with Vulkan.
 Some of you who've taken biology classes may remember your professor lecturing about [non-Mendelian genetics](https://en.wikipedia.org/wiki/Non-Mendelian_inheritance) and demonstrating codominance with a picture of a white rose and red rose breeding to make a rose with red AND white petals. 
 It's a poor example, but fine for intro biology. That flower, though, is an example of [chimerism](https://en.wikipedia.org/wiki/Chimera_(genetics)), and that's what the logo of the mod is.
