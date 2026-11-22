@@ -2,6 +2,12 @@
 
 On NVIDIA drivers 621.14 and 621.24, [Alpha Piscium](https://modrinth.com/shader/alpha-piscium) crashes the game with `VK_ERROR_DEVICE_LOST` a few seconds after you join a world. This is a driver bug: Iris's Vulkan build for 26.3 renderer crashes the same way, and the pack runs fine on driver 610.74. I'm not sure the latest driver where it works, but 610.74 is the last driver I tried where it worked.
 
+### Packs that fail to load
+- Steadfast
+
+### Performance
+- Some hardware configurations, particularly AMD, see a loss of performance rather than gain
+
 ### Distant particles and mobs disappear
 
 [VulkanMod Reforged](https://modrinth.com/mod/vulkanmod-reforged) culls particles and entities on its own, so smoke, portal particles and faraway mobs can thin out or vanish. To bring the particles back, set Particle Culling to Off in VulkanMod's video settings.
