@@ -4,7 +4,7 @@ On NVIDIA drivers 621.14 and 621.24, [Alpha Piscium](https://modrinth.com/shader
 
 ### Packs known to fail
 
-- Steadfast
+- Steadfast (fixed in next release)
 
 ### Performance
 
