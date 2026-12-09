@@ -20,10 +20,12 @@ Select a pack and click Shader Pack Settings... to change its options. Chimera s
 
 ## Chimera's settings
 
-VulkanMod's options screen has a Chimera page with two settings:
+VulkanMod's options screen has a Chimera page. Its Shaders tab has two settings:
 
 - Max Shadow Distance: how far shadows reach, in chunks, for packs that don't set their own distance.
 - Color Space: converts the image for a wide-gamut display. sRGB leaves it unchanged.
+
+The Performance and Advanced tabs hold the upscaling settings. See [DLSS](DLSS).
 
 ## Commands
 

@@ -20,6 +20,10 @@ Not yet. If you'd like one for newer versions of Minecraft on Mojang's official 
 
 On NVIDIA cards, yes. On my machine I see around a 10-15% FPS uplift in my testing scene, sometimes up to 20% (setup in the [README](https://github.com/shayangohar/chimera-shaders#status)). On AMD (from my very limited testing from friends with AMD cards) it appears to do nothing FPS-wise, but that could also be explained by older RDNA 2 or just a system bottleneck. In heavy modpacks, like [ATM10](https://www.curseforge.com/minecraft/modpacks/all-the-mods-10), FPS might even be lower than Iris due to a myriad of reasons. Future updates will aim to boost performance even more.
 
+### Does Chimera support DLSS?
+
+Yes, on NVIDIA RTX cards with a shader pack loaded. See [DLSS](DLSS).
+
 ### How does Chimera work?
 
 A shader pack is a set of [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) (OpenGL Shading Language) programs. Iris and OptiFine hand that to your GPU drivers (with some patching), and the driver runs them on your hardware. Evidently, though, Vulkan is not OpenGL. While GLSL can natively compile to [SPIR-V](https://www.khronos.org/spir/) for Vulkan, Vulkan is far stricter and will not be as forgiving on certain code conventions as OpenGL. Chimera's core, then, is a GLSL-to-Vulkan-GLSL [transpiler](https://en.wikipedia.org/wiki/Source-to-source_compiler) (good thing I paid attention in my Compiler Design course!). The code passes through a preprocessor, a lexer, a parser, rewriting passes on the syntax tree, then Google's [shaderc](https://github.com/google/shaderc) to ultimately compile into SPIR-V. A runtime inside VulkanMod then runs the pack's passes in the order Iris would.
