@@ -4,7 +4,7 @@ Chimera can upscale shader packs with NVIDIA DLSS Super Resolution. The pack ren
 
 - An NVIDIA RTX graphics card (RTX 20 series or newer) and a recent driver.
 - Windows. Linux should work, but I haven't been able to test it (see [Linux](#linux)).
-- A shader pack
+- A shader pack.
 - NVIDIA's DLSS library, `nvngx_dlss.dll`. Chimera can download it for you.
 
 ## Turning it on
@@ -17,7 +17,7 @@ The pack reloads once so DLSS can adjust its anti-aliasing.
 
 ### Getting the library yourself
 
-If the download fails, or you'd rather do it by hand, grab `nvngx_dlss.dll` from [NVIDIA's DLSS repository](https://github.com/NVIDIA/DLSS/tree/v310.9.16/lib/Windows_x86_64/rel) and put it in the `chimera/dlss` folder in your game directory, then reopen the settings screen. I
+If the download fails, or you'd rather do it by hand, grab `nvngx_dlss.dll` from [NVIDIA's DLSS repository](https://github.com/NVIDIA/DLSS/tree/v310.9.16/lib/Windows_x86_64/rel) and put it in the `chimera/dlss` folder in your game directory, then reopen the settings screen.
 
 The file is NVIDIA's property and comes under [NVIDIA's licence](https://github.com/NVIDIA/DLSS/blob/v310.9.16/LICENSE.txt). To accept it, you must be an adult or have a parent's or guardian's consent.
 
