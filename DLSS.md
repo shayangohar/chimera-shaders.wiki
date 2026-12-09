@@ -4,7 +4,7 @@ Chimera can upscale shader packs with NVIDIA DLSS Super Resolution. The pack ren
 
 - An NVIDIA RTX graphics card (RTX 20 series or newer) and a recent driver.
 - Windows. Linux should work, but I haven't been able to test it (see [Linux](#linux)).
-- A shader pack. DLSS doesn't run without one.
+- A shader pack
 - NVIDIA's DLSS library, `nvngx_dlss.dll`. Chimera can download it for you.
 
 ## Turning it on
@@ -17,13 +17,13 @@ The pack reloads once so DLSS can adjust its anti-aliasing.
 
 ### Getting the library yourself
 
-If the download fails, or you'd rather do it by hand, grab `nvngx_dlss.dll` from [NVIDIA's DLSS repository](https://github.com/NVIDIA/DLSS/tree/v310.9.16/lib/Windows_x86_64/rel) and put it in the `chimera/dlss` folder in your game directory, then reopen the settings screen. I test Chimera with version 310.9.16, the same one the button downloads.
+If the download fails, or you'd rather do it by hand, grab `nvngx_dlss.dll` from [NVIDIA's DLSS repository](https://github.com/NVIDIA/DLSS/tree/v310.9.16/lib/Windows_x86_64/rel) and put it in the `chimera/dlss` folder in your game directory, then reopen the settings screen. I
 
-Either way, the file is NVIDIA's and comes under [NVIDIA's licence](https://github.com/NVIDIA/DLSS/blob/v310.9.16/LICENSE.txt). To accept it, you must be an adult or have a parent's or guardian's consent.
+The file is NVIDIA's property and comes under [NVIDIA's licence](https://github.com/NVIDIA/DLSS/blob/v310.9.16/LICENSE.txt). To accept it, you must be an adult or have a parent's or guardian's consent.
 
-### What goes online
+### Online Connectivity
 
-Chimera goes online only when you click Download, and then only to NVIDIA's GitHub. It checks the file's size and SHA-256 hash before using it. Separately, NGX (the part of NVIDIA's driver that runs DLSS) may check NVIDIA's servers for DLSS updates, as it does in any game with DLSS.
+Chimera goes online only when you click Download, and only to connect to NVIDIA's GitHub. It verifies the downloaded files by size and hash before use. Separately, NGX (the part of NVIDIA's driver that runs DLSS) may check NVIDIA's servers for DLSS updates, as it does in any game with DLSS.
 
 ## Settings
 
@@ -52,7 +52,7 @@ Model has three presets besides Auto:
 - Preset M (DLSS 4.5) shows more detail at Performance.
 - Preset L (DLSS 4.5) shows the most detail at Ultra Performance.
 
-M and L are much slower on RTX 20 and 30 series cards, so Auto sticks to K on those. On RTX 40 and 50 series, Auto follows NVIDIA's picks: K up to Balanced, M for Performance and L for Ultra Performance.
+M and L are much slower on RTX 20 and 30 series cards, so Auto sticks to K on those. On RTX 40 and 50 series, Auto follows NVIDIA's recommendations: K up to Balanced, M for Performance and L for Ultra Performance.
 
 While DLSS runs, VulkanMod's Render Scale reads "Set by DLSS".
 
@@ -65,7 +65,7 @@ While DLSS runs, VulkanMod's Render Scale reads "Set by DLSS".
 | Adjust Pack TAA | On | Turns off the pack's own anti-aliasing. Turn it off only if a pack breaks with DLSS. |
 | Full-Res Post Effects | Off | Runs the pack's effects after its anti-aliasing, such as bloom and grain, at full resolution. Sharper, but slower. |
 
-Full-Res Post Effects can cost a lot in packs with long post chains. On my machine (RTX 5080, 1440p, Performance), Kappa went from 200 to 170 FPS with it on, while Complementary Reimagined went from 370 to 350.
+Full-Res Post Effects can cost a lot in packs with long post chains, like Kappa. 
 
 ## Shader packs and anti-aliasing
 
@@ -84,11 +84,9 @@ With DLSS on, F3 shows two lines on the right:
 [Chimera] DLSS: pack TAA off (Complementary)
 ```
 
-The first line has the mode and the resolution the pack renders at. The second says what happened to the pack's TAA, and with Full-Res Post Effects on, which pass DLSS runs after.
-
 ## Performance
 
-Heavy packs gain the most, since DLSS cuts the number of pixels they render. DLSS itself costs a fixed slice of GPU time (about 0.75 ms on my RTX 5080) plus a little CPU time for object motion. So if your CPU is the bottleneck, as it often is with light packs at high frame rates, DLSS can lower your FPS.
+Heavy packs gain the most, since DLSS cuts the number of pixels they render. DLSS itself costs a fixed slice of GPU time (about 0.75 ms on an RTX 5080) plus a little CPU time for object motion. So if your CPU is the bottleneck, as it often is with light packs at high frame rates, DLSS can lower your FPS.
 
 On my machine (RTX 5080, 1440p, Performance), Complementary Reimagined went from 293 to 360 FPS. BSL, which was already CPU-limited, dropped from 352 to 332.
 
