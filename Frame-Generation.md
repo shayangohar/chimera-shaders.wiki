@@ -2,7 +2,7 @@ Chimera can run NVIDIA DLSS Frame Generation. Between the frames the game draws,
 
 ## What you need
 
-- An NVIDIA RTX 40 series card or newer, and a recent driver. RTX 40 cards generate one extra frame (2x), RTX 50 cards up to three (4x).
+- An NVIDIA RTX 40 series card or newer, and a recent driver. RTX 40 cards generate one extra frame (2x), RTX 50 cards up to five (6x).
 - Windows, with Hardware-accelerated GPU Scheduling turned on in Windows' graphics settings.
 - A shader pack.
 - NVIDIA's Streamline libraries (5 MB). Chimera can download them for you.
@@ -14,7 +14,7 @@ You don't need DLSS upscaling on for Frame Generation, but the two work together
 1. Open Video Settings, then Chimera, then the Performance tab.
 2. Under Frame Generation, click Download next to Streamline Libraries and accept NVIDIA's licence.
 3. Set Frame Generation to 2x and click Apply.
-4. Restart the game. Frame Generation has to start with the game, so the first time needs a restart. On an RTX 50 card, 3x and 4x show up after that restart.
+4. Restart the game. Frame Generation has to start with the game, so the first time needs a restart. On an RTX 50 card, 3x to 6x show up after that restart.
 
 Frame Generation turns VSync off. 
 
@@ -28,7 +28,7 @@ Just like the DLSS download, Chimera only goes online when you click Download to
 
 | Setting | Tab | What it does |
 |---|---|---|
-| Frame Generation | Performance | Off, or your FG multiplier: 2x, up to 4x on RTX 50 cards. |
+| Frame Generation | Performance | Off, or your FG multiplier: 2x, up to 6x on RTX 50 cards. |
 | Reflex Low Latency | Performance | Lowers input delay. On + Boost also keeps the GPU clocked up, at some power cost. Required by Frame Generation. |
 | Interface Mask | Advanced | Keeps the HUD steady in generated frames. On by default. Turn it off if a mod's HUD looks wrong. |
 | Object Motion | Advanced | Shared with DLSS: tells Frame Generation how things move. See [DLSS](DLSS#advanced-tab). |
