@@ -12,7 +12,7 @@ Some hardware configurations, particularly AMD, see a loss of performance rather
 
 ### Create's instanced rendering is experimental
 
-[Flywheel](https://github.com/Engine-Room/Flywheel), Create's instanced renderer, doesn't run on VulkanMod, so Chimera has its own Flywheel backend. With it, [Create](https://modrinth.com/mod/create)'s moving parts draw as instances again, which is a lot faster in big builds. It's off by default: turn on Instanced Rendering in the Create section of Chimera's Performance tab. If something looks wrong, turn it off and [let me know](Reporting-bugs).
+[Flywheel](https://github.com/Engine-Room/Flywheel), Create's instanced renderer, doesn't run on VulkanMod, so Chimera has its own Flywheel backend. With it, [Create](https://modrinth.com/mod/create)'s moving parts draw as instances again, which is a lot faster in big builds. It's on by default. If something looks wrong, turn off Instanced Rendering in the Create section of Chimera's Performance tab and [let me know](Reporting-bugs).
 
 Chimera draws the instances with a pack's block entity programs, not its Colorwheel (`clrwl_*`) ones, so a pack with Colorwheel support may not look exactly like it does on Iris with Colorwheel.
 

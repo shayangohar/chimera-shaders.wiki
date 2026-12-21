@@ -32,7 +32,7 @@ The Performance tab has:
 - Terrain Face Culling: skips terrain faces that point away from you. On by default.
 - Fast Chunk Loading: builds and uploads as many chunks as each frame has time for, like Sodium does. On by default.
 - Shader Cache: keeps compiled shaders on disk (256 MB by default), so a pack you've loaded before loads faster after a restart. Clear it from here too.
-- Create, only with Create installed: Instanced Rendering, Instanced Chains and Off-Screen Culling. Instanced Rendering is experimental and off by default, see [Known issues](Known-issues).
+- Create, only with Create installed: Instanced Rendering, Instanced Chains and Off-Screen Culling. Instanced Rendering is experimental and on by default, see [Known issues](Known-issues).
 
 The Advanced tab has DLSS's finer settings and Frame Generation's Interface Mask.
 

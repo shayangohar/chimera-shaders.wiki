@@ -54,7 +54,7 @@ No. [Distant Horizons](https://modrinth.com/mod/distanthorizons) draws with Open
 
 ### Does Create or Create Aeronautics work?
 
-Yes. Chimera has its own [Flywheel](https://github.com/Engine-Room/Flywheel) backend, so Create's moving parts can draw as instances, which is much faster in big builds. It's still experimental and off by default. Aeronautics works too, but purpose-built compatibility hasn't been made yet. See [Compatibility](Compatibility) and [Known issues](Known-issues). 
+Yes. Chimera has its own [Flywheel](https://github.com/Engine-Room/Flywheel) backend, so Create's moving parts can draw as instances, which is much faster in big builds. It's on by default, though still experimental. Aeronautics works too, but purpose-built compatibility hasn't been made yet. See [Compatibility](Compatibility) and [Known issues](Known-issues). 
 
 ### Why is it called Chimera? 
 
