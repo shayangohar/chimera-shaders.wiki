@@ -58,13 +58,13 @@ My personal machine is an RTX 5080 on driver version 621.24. AMD and Intel SHOUL
 ## Supported Mods
 
 - [Euphoria Patches](https://modrinth.com/mod/euphoria-patches)
-- [Create](https://modrinth.com/mod/create) (in the sense it won't crash, lots of Create machines will be not performant)
-- [Aeronautics](https://modrinth.com/mod/create-aeronautics) (similar vein - won't crash and WILL render, though likely not seamlessly)
+- [Create](https://modrinth.com/mod/create), with experimental instanced rendering through Chimera's own Flywheel backend (see [Known issues](Known-issues))
+- [Aeronautics](https://modrinth.com/mod/create-aeronautics) (won't crash and WILL render, though Sable sub-levels are broken in Photon, see [Known issues](Known-issues))
 
 ## Not supported
 
 - [Distant Horizons](https://modrinth.com/mod/distanthorizons). Chimera skips a pack's `dh_*` programs. (Hopefully not for long!)
-- Create's instanced rendering. Chimera skips a pack's Colorwheel (`clrwl_*`) programs. 
+- A pack's Colorwheel (`clrwl_*`) programs. Chimera draws Create's instances with the pack's block entity programs instead.
 - [Voxy](https://modrinth.com/mod/voxy) (will likely never be supported without a full mod rewrite AFAIK)
 - [Photonics](https://modrinth.com/mod/photonics) - if you want voxel lighting, I suggest [Rethinking Voxels](https://modrinth.com/shader/rethinking-voxels)
 - Shaders with [Physics Mod](https://modrinth.com/mod/physicsmod) compat (the shader itself will load, compat features will not)

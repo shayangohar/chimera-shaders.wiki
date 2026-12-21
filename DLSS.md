@@ -110,7 +110,7 @@ If DLSS fails mid-game, Chimera turns it off and the settings page says "DLSS fa
 
 ### Mods that draw their own things
 
-Chimera only tells DLSS how vanilla mobs, items, particles, plants and water move. Anything another mod draws, like Create contraptions, may smear when it moves.
+Chimera tells DLSS how vanilla mobs, items, particles, plants and water move, and Create's moving parts while Instanced Rendering is on. Anything else another mod draws may smear when it moves.
 
 ---
 

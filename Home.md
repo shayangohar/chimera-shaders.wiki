@@ -2,6 +2,7 @@ Chimera runs Iris and OptiFine shader packs on VulkanMod Reforged for NeoForge 1
 
 - [Using Chimera](Using-Chimera)
 - [DLSS](DLSS)
+- [Frame Generation](Frame-Generation)
 - [Compatibility](Compatibility)
 - [Known issues](Known-issues)
 - [FAQ](FAQ)

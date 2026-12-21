@@ -24,6 +24,10 @@ On NVIDIA cards, yes. On my machine I see around a 10-15% FPS uplift in my testi
 
 Yes, on NVIDIA RTX cards with a shader pack loaded. See [DLSS](DLSS).
 
+### Does Chimera support Frame Generation?
+
+Yes, on NVIDIA RTX 40 series cards and newer, on Windows. See [Frame Generation](Frame-Generation).
+
 ### How does Chimera work?
 
 A shader pack is a set of [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_Language) (OpenGL Shading Language) programs. Iris and OptiFine hand that to your GPU drivers (with some patching), and the driver runs them on your hardware. Evidently, though, Vulkan is not OpenGL. While GLSL can natively compile to [SPIR-V](https://www.khronos.org/spir/) for Vulkan, Vulkan is far stricter and will not be as forgiving on certain code conventions as OpenGL. Chimera's core, then, is a GLSL-to-Vulkan-GLSL [transpiler](https://en.wikipedia.org/wiki/Source-to-source_compiler) (good thing I paid attention in my Compiler Design course!). The code passes through a preprocessor, a lexer, a parser, rewriting passes on the syntax tree, then Google's [shaderc](https://github.com/google/shaderc) to ultimately compile into SPIR-V. A runtime inside VulkanMod then runs the pack's passes in the order Iris would.
@@ -50,7 +54,7 @@ No. [Distant Horizons](https://modrinth.com/mod/distanthorizons) draws with Open
 
 ### Does Create or Create Aeronautics work?
 
-Yes, but no [Flywheel](https://github.com/Engine-Room/Flywheel) support at the moment. I can't guarantee good performance. See [Compatibility](Compatibility) and [Known issues](Known-issues). 
+Yes. Chimera has its own [Flywheel](https://github.com/Engine-Room/Flywheel) backend, so Create's moving parts can draw as instances, which is much faster in big builds. It's still experimental and off by default. Aeronautics works too, except Sable sub-levels in Photon. See [Compatibility](Compatibility) and [Known issues](Known-issues). 
 
 ### Why is it called Chimera? 
 
