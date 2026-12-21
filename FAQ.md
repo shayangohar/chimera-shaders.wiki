@@ -34,7 +34,7 @@ A shader pack is a set of [GLSL](https://en.wikipedia.org/wiki/OpenGL_Shading_La
 
 ### Does it work on AMD or Intel GPUs?
 
-Should. I don't have access to either myself, so no in-depth testing has been done. If you try one, please [report](Reporting-bugs) how it goes.
+Yes. If you encounter bugs on these vendors, please [report](Reporting-bugs) them.
 
 ### Will my Iris pack settings carry over?
 
@@ -50,11 +50,11 @@ Chimera failed to load some portion of a pack. Please submit a [bug report](Repo
 
 ### Does Distant Horizons work?
 
-No. [Distant Horizons](https://modrinth.com/mod/distanthorizons) draws with OpenGL directly, so it doesn't run on VulkanMod, and Chimera skips a pack's `dh_*` programs. I hope to change this in the future. 
+No. [Distant Horizons](https://modrinth.com/mod/distanthorizons) draws with OpenGL directly, so it doesn't run on VulkanMod, and Chimera skips a pack's `dh_*` programs. When Seedgen Vulkanite releases, I will be adding compatibility for that mod. 
 
 ### Does Create or Create Aeronautics work?
 
-Yes. Chimera has its own [Flywheel](https://github.com/Engine-Room/Flywheel) backend, so Create's moving parts can draw as instances, which is much faster in big builds. It's still experimental and off by default. Aeronautics works too, except Sable sub-levels in Photon. See [Compatibility](Compatibility) and [Known issues](Known-issues). 
+Yes. Chimera has its own [Flywheel](https://github.com/Engine-Room/Flywheel) backend, so Create's moving parts can draw as instances, which is much faster in big builds. It's still experimental and off by default. Aeronautics works too, but purpose-built compatibility hasn't been made yet. See [Compatibility](Compatibility) and [Known issues](Known-issues). 
 
 ### Why is it called Chimera? 
 
