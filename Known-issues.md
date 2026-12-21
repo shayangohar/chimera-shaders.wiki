@@ -18,9 +18,9 @@ Chimera draws the instances with a pack's block entity programs, not its Colorwh
 
 Vanillin breaks it: Vanillin bundles an older Flywheel, which the game loads instead of Create's, and Chimera's backend needs Create's.
 
-### Sable sub-levels render wrong in Photon
+### Sable sub-levels render wrong in certain packs
 
-[Sable](https://github.com/ryanhcode/sable) sub-levels, like the ships in [Create Aeronautics](https://modrinth.com/mod/create-aeronautics), render incorrectly with [Photon](https://modrinth.com/shader/photon-shader). Someone reported this to me and it's still there.
+[Sable](https://github.com/ryanhcode/sable) sub-levels, like the ships in [Create Aeronautics](https://modrinth.com/mod/create-aeronautics), render incorrectly with [Photon](https://modrinth.com/shader/photon-shader), and may not work correctly with all packs.
 
 ### "Missing Vulkan texture" warning in the log
 
